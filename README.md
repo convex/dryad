@@ -93,7 +93,7 @@ The schema of this table can be found in `convex/schema.ts` in this repository. 
     extensions: v.array(v.string()),
     exclusions: v.optional(v.array(v.string())), // defaults to no exclusions
     byteLimit: v.optional(v.number()), // defaults to 24,000 bytes
-    chatModel: v.optional(v.string()), // defaults to gpt-4
+    chatModel: v.optional(v.string()), // defaults to gpt-6-luna
   }),
 ```
 
@@ -106,7 +106,7 @@ The schema of this table can be found in `convex/schema.ts` in this repository. 
 - **exclusions** - An array of relative file paths with the repository you wish to explicitly skip indexing.
 - **byteLimit** - Do not index files larger than this byte count. Large files will produce more tokens
   that the OpenAI model is able to process in one pass.
-- **chatModel** - Which OpenAI chat model to use for summarizing the purposes of source files. Typical choices are `gpt-3.5-turbo`, `gpt-4`.
+- **chatModel** - Which OpenAI chat model to use for summarizing the purposes of source files. Typical choices are `gpt-6-luna`, `gpt-6.2-sol`.
 
 # How dryad works
 

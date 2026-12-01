@@ -5,7 +5,7 @@
 import OpenAI from "openai";
 import { Doc } from "./_generated/dataModel";
 
-const DEFAULT_MODEL = "gpt-4";
+const DEFAULT_MODEL = "gpt-6-luna";
 
 /** Given a file at `path` and a file contents of `body`, provide a summary of
  * the high-level goals of the source code file.
